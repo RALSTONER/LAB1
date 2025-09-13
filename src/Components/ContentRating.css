@@ -19,6 +19,13 @@
   .rating-buttons {
     margin-top: 10px;
   }
+  p{
+    font-size: 20px;
+    margin-bottom: 10px;
+    width:200px;
+    text-align: center;
+    text-wrap: balance;
+  }
   
   .like-button,
   .dislike-button {
